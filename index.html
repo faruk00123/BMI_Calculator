@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+        }
+        #main{
+            display: flex;
+            justify-content: center;
+            margin:0 auto;
+            align-items: center;
+            height: 100vh;
+        }
+        .child{
+            background-image: linear-gradient(#ff3385, #6666ff);
+            padding: 20px 15px;
+            border-radius: 10px;
+            
+        }
+        h1{
+            color: #ffff;
+            text-align: center;
+            margin: 0 0 10px 0;
+            font-weight: 900;
+        }
+        #form label{
+            color: #ffff;
+            display: block;
+            margin: 10px 0 2px 0;
+            font-size: 16px;
+        }
+        #form input{
+            width: 100%;
+            padding: 5px 3px;
+            border-radius: 2px;
+            background-image: linear-gradient(#ffb84d, #00ffbf);
+            border: none;
+        }
+        #form input:focus{
+            outline: none;
+        }
+        #btn{
+            padding: 7px 15px;
+            margin: 10px 0;
+            border-radius: 2px;
+            border: none;
+            cursor: pointer;
+        }
+        #result{
+            background-color: #ffff;
+            display: inline-block;
+            padding: 10px 6px;
+            border-radius: 3px;
+            display:none;
+        }
+        #result h2{
+            margin-top: 10px;
+            font-size: 40px;
+            text-align: center;
+        }
+        #result h4{
+            text-align: center;
+            font-size: 29px;
+        }
+        .time{
+            display: flex;
+            align-items: center;
+        }
+        .mainTime{
+            display: flex;
+            margin: 0 0 0 12px;
+            background-color: #ffff;
+            padding: 7px 15px;
+            border-radius: 2px;
+            border: none;
+            align-items: center;
+        }
+        #startTime{
+            margin-left: 5px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div class="child">
+            <h1>BMI Calculator</h1>
+        <form id="form">
+            <label for="">Height</label>
+            <input id="height" type="number" placeholder="In CM" required>
+            <label for="">Weight</label>
+            <input id="weight" type="number" placeholder="In KG" required>
+            <div class="time">
+                <button id="btn" type="submit">Calculate</button>
+                <div class="mainTime">
+                    <h5 id="text">Calculation time: 10s</h5>
+                    <p id="startTime"></p>
+                </div>
+            </div>
+        </form>
+        <div id="result">
+            <h4>Your BMI Score</h4>
+            <h2 id="score"></h2>
+        </div>
+        </div>
+    </div>
+    <script src="App.js"></script>
+</body>
+</html>
